@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T13:59:29Z",
-  "updated_ist": "07 Dec 2026 \u00b7 19:29 IST",
+  "updated": "2026-12-07T23:24:47Z",
+  "updated_ist": "08 Dec 2026 \u00b7 04:54 IST",
   "version": "3.1",
   "indicators": {
     "gdp": {
@@ -206,24 +206,24 @@
       "warning": null
     },
     "us10y": {
-      "value": 5.08,
+      "value": 5.01,
       "unit": "%",
       "period": "07 Dec 2026",
       "label": "US 10Y Treasury Yield",
       "status": "warn",
       "badge": "WATCH",
-      "change": "5.08%",
+      "change": "5.01%",
       "dir": "fl",
-      "warning": "US 10Y 5.08% \u2014 FII outflow pressure on India"
+      "warning": "US 10Y 5.01% \u2014 FII outflow pressure on India"
     },
     "us_vix": {
-      "value": 18.5,
+      "value": 21.7,
       "unit": "",
       "period": "07 Dec 2026",
       "label": "VIX (US Fear Index)",
-      "status": "good",
-      "badge": "CALM",
-      "change": "US VIX: 18.5",
+      "status": "warn",
+      "badge": "ELEVATED",
+      "change": "US VIX: 21.7",
       "dir": "fl",
       "warning": null
     },
@@ -265,7 +265,7 @@
       "dy": 1.32
     },
     "NIFTY NEXT 50": {
-      "level": 73716.5,
+      "level": 73719.55,
       "open": 73520.55,
       "high": 73716.5,
       "low": 73195.55,
@@ -330,7 +330,7 @@
       "dy": 1.25
     },
     "NIFTY 100": {
-      "level": 26798.25,
+      "level": 26798.45,
       "open": 26620.35,
       "high": 26798.25,
       "low": 26557.95,
@@ -382,7 +382,7 @@
       "dy": 0.84
     },
     "NIFTY MIDCAP 100": {
-      "level": 62385.6,
+      "level": 62394.95,
       "open": 62112.95,
       "high": 62385.6,
       "low": 61960.45,
@@ -395,7 +395,7 @@
       "dy": 0.87
     },
     "NIFTY SMLCAP 100": {
-      "level": 19915.95,
+      "level": 19917.65,
       "open": 19756.95,
       "high": 19915.95,
       "low": 19722.35,
@@ -590,7 +590,7 @@
       "dy": 0.98
     },
     "NIFTY FMCG": {
-      "level": 49622.25,
+      "level": 49623.45,
       "open": 49269.6,
       "high": 49622.25,
       "low": 49123.0,
@@ -837,7 +837,7 @@
       "dy": 0.67
     },
     "NIFTY DIV OPPS 50": {
-      "level": 6032.65,
+      "level": 6032.75,
       "open": 5939.75,
       "high": 6032.65,
       "low": 5938.25,
@@ -954,7 +954,7 @@
       "dy": null
     },
     "NIFTY ALPHA 50": {
-      "level": 55797.75,
+      "level": 55810.6,
       "open": 55473.65,
       "high": 55813.25,
       "low": 55317.7,
@@ -2061,7 +2061,7 @@
   },
   "flows": {
     "date": "07 Dec 2026",
-    "updated": "2026-12-07T13:59:35Z",
+    "updated": "2026-12-07T23:24:55Z",
     "categories": [
       {
         "category": "DII",
@@ -2126,6 +2126,6 @@
       "year": "2025"
     }
   },
-  "regime_score": 90,
+  "regime_score": 88,
   "regime": "RISK-ON"
 }
