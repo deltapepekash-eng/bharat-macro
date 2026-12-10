@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-09T17:10:51Z",
-  "updated_ist": "09 Dec 2026 \u00b7 22:40 IST",
+  "updated": "2026-12-10T00:23:20Z",
+  "updated_ist": "10 Dec 2026 \u00b7 05:53 IST",
   "version": "3.1",
   "indicators": {
     "gdp": {
-      "value": 6.4,
+      "value": 7.57,
       "unit": "%",
-      "period": "FY25",
+      "period": "2025",
       "label": "GDP Growth (YoY)",
       "status": "good",
-      "badge": "NORMAL",
-      "change": "6.4% YoY",
+      "badge": "STRONG",
+      "change": "7.57% YoY",
       "dir": "up",
       "warning": null,
       "history": {
@@ -54,7 +54,7 @@
     "repo": {
       "value": 6.0,
       "unit": "%",
-      "period": "09 Dec 2026",
+      "period": "10 Dec 2026",
       "label": "Repo Rate",
       "status": "good",
       "badge": "ACCOMMODATIVE",
@@ -65,7 +65,7 @@
     "gsec": {
       "value": 6.74,
       "unit": "%",
-      "period": "09 Dec 2026",
+      "period": "10 Dec 2026",
       "label": "10Y G-Sec Yield",
       "status": "good",
       "badge": "NORMAL",
@@ -76,18 +76,18 @@
     "inrusd": {
       "value": 84.3,
       "unit": "\u20b9",
-      "period": "09 Dec 2026",
+      "period": "10 Dec 2026",
       "label": "INR / USD",
       "status": "good",
       "badge": "STABLE",
-      "change": "RBI Reference Rate \u00b7 09 Dec 2026",
+      "change": "RBI Reference Rate \u00b7 10 Dec 2026",
       "dir": "fl",
       "warning": null
     },
     "nifty50_lvl": {
       "value": 25963.35,
       "unit": "",
-      "period": "09 Dec 2026",
+      "period": "10 Dec 2026",
       "label": "Nifty 50 Level",
       "status": "good",
       "badge": "LIVE",
@@ -98,7 +98,7 @@
     "nifty_pe": {
       "value": 21.15,
       "unit": "x",
-      "period": "09 Dec 2026",
+      "period": "10 Dec 2026",
       "label": "Nifty 50 P/E",
       "status": "good",
       "badge": "FAIR",
@@ -109,7 +109,7 @@
     "nifty_pb": {
       "value": 3.19,
       "unit": "x",
-      "period": "09 Dec 2026",
+      "period": "10 Dec 2026",
       "label": "Nifty 50 P/B",
       "status": "good",
       "badge": "FAIR",
@@ -118,9 +118,9 @@
       "warning": null
     },
     "india_vix": {
-      "value": 14.44,
+      "value": 14.45,
       "unit": "",
-      "period": "09 Dec 2026",
+      "period": "10 Dec 2026",
       "label": "India VIX",
       "status": "good",
       "badge": "LOW FEAR",
@@ -131,7 +131,7 @@
     "brent": {
       "value": 74.0,
       "unit": "$/bbl",
-      "period": "09 Dec 2026",
+      "period": "10 Dec 2026",
       "label": "Brent Crude Oil",
       "status": "good",
       "badge": "INDIA POSITIVE",
@@ -142,7 +142,7 @@
     "crude_wti": {
       "value": 69.5,
       "unit": "$/bbl",
-      "period": "09 Dec 2026",
+      "period": "10 Dec 2026",
       "label": "WTI Crude Oil",
       "status": "good",
       "badge": "BENIGN",
@@ -153,7 +153,7 @@
     "gold": {
       "value": 3340.0,
       "unit": "$/oz",
-      "period": "09 Dec 2026",
+      "period": "10 Dec 2026",
       "label": "Gold",
       "status": "warn",
       "badge": "RECORD HIGH",
@@ -164,7 +164,7 @@
     "silver": {
       "value": 32.8,
       "unit": "$/oz",
-      "period": "09 Dec 2026",
+      "period": "10 Dec 2026",
       "label": "Silver",
       "status": "good",
       "badge": "INDUSTRIAL",
@@ -175,7 +175,7 @@
     "copper": {
       "value": 4.62,
       "unit": "$/lb",
-      "period": "09 Dec 2026",
+      "period": "10 Dec 2026",
       "label": "Copper (Dr. Copper)",
       "status": "good",
       "badge": "GROWTH OK",
@@ -186,7 +186,7 @@
     "dxy": {
       "value": 99.1,
       "unit": "",
-      "period": "09 Dec 2026",
+      "period": "10 Dec 2026",
       "label": "US Dollar Index (DXY)",
       "status": "good",
       "badge": "EM POSITIVE",
@@ -197,7 +197,7 @@
     "fed_rate": {
       "value": 3.88,
       "unit": "%",
-      "period": "09 Dec 2026",
+      "period": "10 Dec 2026",
       "label": "Fed Funds Rate",
       "status": "good",
       "badge": "NEUTRAL",
@@ -208,7 +208,7 @@
     "us10y": {
       "value": 5.01,
       "unit": "%",
-      "period": "09 Dec 2026",
+      "period": "10 Dec 2026",
       "label": "US 10Y Treasury Yield",
       "status": "warn",
       "badge": "WATCH",
@@ -219,7 +219,7 @@
     "us_vix": {
       "value": 21.8,
       "unit": "",
-      "period": "09 Dec 2026",
+      "period": "10 Dec 2026",
       "label": "VIX (US Fear Index)",
       "status": "warn",
       "badge": "ELEVATED",
@@ -230,7 +230,7 @@
     "us_nfp": {
       "value": -6.0,
       "unit": "K",
-      "period": "09 Dec 2026",
+      "period": "10 Dec 2026",
       "label": "US Non-Farm Payrolls (Monthly)",
       "status": "danger",
       "badge": "WEAK",
@@ -241,7 +241,7 @@
     "us_unemp": {
       "value": 4.0,
       "unit": "%",
-      "period": "09 Dec 2026",
+      "period": "10 Dec 2026",
       "label": "US Unemployment Rate",
       "status": "good",
       "badge": "FULL EMPLOYMENT",
@@ -265,7 +265,7 @@
       "dy": 1.31
     },
     "NIFTY NEXT 50": {
-      "level": 73689.55,
+      "level": 73678.75,
       "open": 73722.3,
       "high": 73891.8,
       "low": 73528.1,
@@ -317,7 +317,7 @@
       "dy": 0.75
     },
     "NIFTY FPI 150": {
-      "level": 1634.25,
+      "level": 1634.2,
       "open": 1634.25,
       "high": 1638.35,
       "low": 1627.75,
@@ -330,7 +330,7 @@
       "dy": 1.25
     },
     "NIFTY 100": {
-      "level": 26832.35,
+      "level": 26831.7,
       "open": 26812.8,
       "high": 26908.95,
       "low": 26717.8,
@@ -343,7 +343,7 @@
       "dy": 1.32
     },
     "NIFTY 200": {
-      "level": 14698.8,
+      "level": 14698.65,
       "open": 14689.8,
       "high": 14739.7,
       "low": 14642.15,
@@ -356,7 +356,7 @@
       "dy": 1.23
     },
     "NIFTY 500": {
-      "level": 24308.2,
+      "level": 24307.75,
       "open": 24287.1,
       "high": 24365.75,
       "low": 24221.15,
@@ -382,7 +382,7 @@
       "dy": 0.83
     },
     "NIFTY MIDCAP 100": {
-      "level": 62833.1,
+      "level": 62836.65,
       "open": 62825.15,
       "high": 63044.05,
       "low": 62681.5,
@@ -395,7 +395,7 @@
       "dy": 0.86
     },
     "NIFTY SMLCAP 100": {
-      "level": 20105.65,
+      "level": 20100.3,
       "open": 19990.25,
       "high": 20146.2,
       "low": 19987.15,
@@ -408,7 +408,7 @@
       "dy": 0.6
     },
     "INDIA VIX": {
-      "level": 14.44,
+      "level": 14.45,
       "open": 14.43,
       "high": 14.78,
       "low": 13.69,
@@ -421,7 +421,7 @@
       "dy": null
     },
     "NIFTY MIDCAP 150": {
-      "level": 22962.9,
+      "level": 22965.2,
       "open": 22961.3,
       "high": 23033.1,
       "low": 22897.15,
@@ -434,7 +434,7 @@
       "dy": 0.91
     },
     "NIFTY SMLCAP 50": {
-      "level": 10246.15,
+      "level": 10243.7,
       "open": 10197.55,
       "high": 10289.9,
       "low": 10195.85,
@@ -447,7 +447,7 @@
       "dy": 0.62
     },
     "NIFTY SMLCAP 250": {
-      "level": 18256.65,
+      "level": 18253.1,
       "open": 18197.5,
       "high": 18309.45,
       "low": 18194.75,
@@ -460,7 +460,7 @@
       "dy": 0.73
     },
     "NIFTY MIDSML 400": {
-      "level": 21261.0,
+      "level": 21260.95,
       "open": 21235.95,
       "high": 21319.35,
       "low": 21205.2,
@@ -473,7 +473,7 @@
       "dy": 0.85
     },
     "NIFTY500 MULTICAP": {
-      "level": 17075.25,
+      "level": 17074.65,
       "open": 17055.25,
       "high": 17109.2,
       "low": 17020.65,
@@ -486,7 +486,7 @@
       "dy": 1.08
     },
     "NIFTY LARGEMID250": {
-      "level": 17181.7,
+      "level": 17182.3,
       "open": 17174.6,
       "high": 17224.2,
       "low": 17126.1,
@@ -499,7 +499,7 @@
       "dy": 1.12
     },
     "NIFTY TOTAL MKT": {
-      "level": 13694.7,
+      "level": 13694.55,
       "open": 13684.8,
       "high": 13727.9,
       "low": 13647.4,
@@ -512,7 +512,7 @@
       "dy": 1.15
     },
     "NIFTY MICROCAP250": {
-      "level": 25233.5,
+      "level": 25238.6,
       "open": 25306.6,
       "high": 25406.7,
       "low": 25210.05,
@@ -525,7 +525,7 @@
       "dy": 0.64
     },
     "NIFTY500 LMS EQL": {
-      "level": 18903.9,
+      "level": 18903.15,
       "open": 18878.85,
       "high": 18942.75,
       "low": 18850.15,
@@ -538,7 +538,7 @@
       "dy": 0.99
     },
     "NIFTY SMALLCAP 500": {
-      "level": 20637.9,
+      "level": 20636.45,
       "open": 20604.55,
       "high": 20714.15,
       "low": 20597.75,
@@ -551,7 +551,7 @@
       "dy": 0.73
     },
     "NIFTY MIDSMALL 50 50": {
-      "level": 20777.5,
+      "level": 20776.55,
       "open": 20743.3,
       "high": 20832.85,
       "low": 20725.05,
@@ -590,7 +590,7 @@
       "dy": 0.98
     },
     "NIFTY FMCG": {
-      "level": 49262.65,
+      "level": 49261.8,
       "open": 49672.8,
       "high": 49684.5,
       "low": 49140.8,
@@ -616,7 +616,7 @@
       "dy": 3.27
     },
     "NIFTY MEDIA": {
-      "level": 1676.55,
+      "level": 1678.85,
       "open": 1678.6,
       "high": 1696.0,
       "low": 1673.15,
@@ -629,7 +629,7 @@
       "dy": 0.84
     },
     "NIFTY METAL": {
-      "level": 11939.25,
+      "level": 11938.5,
       "open": 11990.5,
       "high": 12040.2,
       "low": 11926.0,
@@ -642,7 +642,7 @@
       "dy": 1.52
     },
     "NIFTY PHARMA": {
-      "level": 30390.9,
+      "level": 30392.1,
       "open": 30350.85,
       "high": 30403.85,
       "low": 30081.5,
@@ -655,7 +655,7 @@
       "dy": 0.5
     },
     "NIFTY PSU BANK": {
-      "level": 9798.75,
+      "level": 9798.65,
       "open": 9681.35,
       "high": 9865.55,
       "low": 9676.0,
@@ -681,7 +681,7 @@
       "dy": 0.57
     },
     "NIFTY REALTY": {
-      "level": 942.15,
+      "level": 942.05,
       "open": 951.75,
       "high": 957.7,
       "low": 936.85,
@@ -694,7 +694,7 @@
       "dy": 0.44
     },
     "NIFTY HEALTHCARE": {
-      "level": 18510.1,
+      "level": 18509.2,
       "open": 18480.3,
       "high": 18515.15,
       "low": 18344.25,
@@ -707,7 +707,7 @@
       "dy": 0.46
     },
     "NIFTY CONSR DURBL": {
-      "level": 38509.15,
+      "level": 38506.55,
       "open": 39191.6,
       "high": 39516.65,
       "low": 38448.15,
@@ -720,7 +720,7 @@
       "dy": 0.45
     },
     "NIFTY OIL AND GAS": {
-      "level": 11371.9,
+      "level": 11366.9,
       "open": 11377.65,
       "high": 11400.9,
       "low": 11275.6,
@@ -733,7 +733,7 @@
       "dy": 2.93
     },
     "NIFTY MIDSML HLTH": {
-      "level": 57967.2,
+      "level": 57979.6,
       "open": 57964.0,
       "high": 58098.0,
       "low": 57518.55,
@@ -746,7 +746,7 @@
       "dy": 0.34
     },
     "NIFTY FINSEREXBNK": {
-      "level": 32271.45,
+      "level": 32268.7,
       "open": 32090.85,
       "high": 32476.9,
       "low": 32002.85,
@@ -759,7 +759,7 @@
       "dy": 0.89
     },
     "NIFTY MS FIN SERV": {
-      "level": 22715.95,
+      "level": 22715.8,
       "open": 22553.55,
       "high": 22822.5,
       "low": 22522.75,
@@ -772,7 +772,7 @@
       "dy": 0.86
     },
     "NIFTY MS IT TELCM": {
-      "level": 10554.8,
+      "level": 10556.9,
       "open": 10457.7,
       "high": 10574.3,
       "low": 10430.15,
@@ -785,7 +785,7 @@
       "dy": 1.33
     },
     "NIFTY CHEMICALS": {
-      "level": 29819.75,
+      "level": 29823.0,
       "open": 30011.5,
       "high": 30146.05,
       "low": 29671.45,
@@ -798,7 +798,7 @@
       "dy": 0.51
     },
     "NIFTY500 HEALTH": {
-      "level": 24111.4,
+      "level": 24114.4,
       "open": 24086.05,
       "high": 24118.95,
       "low": 23921.35,
@@ -811,7 +811,7 @@
       "dy": 0.41
     },
     "NIFTY REITS REALTY": {
-      "level": 1942.6,
+      "level": 1942.9,
       "open": 1946.45,
       "high": 1952.4,
       "low": 1933.7,
@@ -824,7 +824,7 @@
       "dy": 3.56
     },
     "NIFTY CEMENT": {
-      "level": 14051.95,
+      "level": 14055.85,
       "open": 14161.4,
       "high": 14161.4,
       "low": 13961.3,
@@ -889,7 +889,7 @@
       "dy": 2.02
     },
     "NIFTY50 TR 2X LEV": {
-      "level": 20583.4,
+      "level": 20666.05,
       "open": 20625.5,
       "high": 20790.85,
       "low": 20470.15,
@@ -902,7 +902,7 @@
       "dy": null
     },
     "NIFTY50 PR 2X LEV": {
-      "level": 13478.6,
+      "level": 13532.7,
       "open": 13506.15,
       "high": 13614.45,
       "low": 13404.45,
@@ -915,7 +915,7 @@
       "dy": null
     },
     "NIFTY50 TR 1X INV": {
-      "level": 167.9,
+      "level": 167.55,
       "open": 167.7,
       "high": 168.35,
       "low": 167.05,
@@ -928,7 +928,7 @@
       "dy": null
     },
     "NIFTY50 PR 1X INV": {
-      "level": 207.15,
+      "level": 206.75,
       "open": 206.95,
       "high": 207.7,
       "low": 206.1,
@@ -954,7 +954,7 @@
       "dy": null
     },
     "NIFTY ALPHA 50": {
-      "level": 56375.2,
+      "level": 56365.4,
       "open": 55885.1,
       "high": 56418.1,
       "low": 55879.5,
@@ -980,7 +980,7 @@
       "dy": 1.37
     },
     "NIFTY100 EQL WGT": {
-      "level": 35505.8,
+      "level": 35503.65,
       "open": 35477.0,
       "high": 35605.55,
       "low": 35404.25,
@@ -1045,7 +1045,7 @@
       "dy": 0.93
     },
     "NIFTY M150 QLTY50": {
-      "level": 23735.25,
+      "level": 23735.2,
       "open": 23733.7,
       "high": 23822.35,
       "low": 23658.6,
@@ -1071,7 +1071,7 @@
       "dy": 0.9
     },
     "NIFTYM150MOMNTM50": {
-      "level": 64799.35,
+      "level": 64807.1,
       "open": 64802.55,
       "high": 65125.75,
       "low": 64588.95,
@@ -1084,7 +1084,7 @@
       "dy": 0.67
     },
     "NIFTY500MOMENTM50": {
-      "level": 55758.3,
+      "level": 55758.95,
       "open": 55751.4,
       "high": 56172.9,
       "low": 55576.85,
@@ -1097,7 +1097,7 @@
       "dy": 0.51
     },
     "NIFTYMS400 MQ 100": {
-      "level": 53267.45,
+      "level": 53270.25,
       "open": 53277.65,
       "high": 53560.8,
       "low": 53105.9,
@@ -1110,7 +1110,7 @@
       "dy": 0.8
     },
     "NIFTYSML250MQ 100": {
-      "level": 49401.85,
+      "level": 49398.95,
       "open": 49240.95,
       "high": 49638.9,
       "low": 49230.8,
@@ -1162,7 +1162,7 @@
       "dy": 2.06
     },
     "NIFTY HIGHBETA 50": {
-      "level": 4365.1,
+      "level": 4365.0,
       "open": 4367.7,
       "high": 4402.55,
       "low": 4350.1,
@@ -1201,7 +1201,7 @@
       "dy": 1.68
     },
     "NIFTY SML250 Q50": {
-      "level": 25093.05,
+      "level": 25104.2,
       "open": 24965.25,
       "high": 25152.3,
       "low": 24964.4,
@@ -1253,7 +1253,7 @@
       "dy": 3.32
     },
     "NIFTY500 EW": {
-      "level": 14750.85,
+      "level": 14750.2,
       "open": 14732.4,
       "high": 14787.1,
       "low": 14716.15,
@@ -1266,7 +1266,7 @@
       "dy": 0.98
     },
     "NIFTY MULTI MQ 50": {
-      "level": 41822.25,
+      "level": 41828.3,
       "open": 41718.35,
       "high": 42069.05,
       "low": 41681.1,
@@ -1279,7 +1279,7 @@
       "dy": 1.14
     },
     "NIFTY500 VALUE 50": {
-      "level": 15700.75,
+      "level": 15702.1,
       "open": 15645.6,
       "high": 15737.6,
       "low": 15641.55,
@@ -1305,7 +1305,7 @@
       "dy": 1.62
     },
     "NIFTY500 QLTY50": {
-      "level": 19621.7,
+      "level": 19620.9,
       "open": 19536.0,
       "high": 19681.6,
       "low": 19531.2,
@@ -1318,7 +1318,7 @@
       "dy": 1.84
     },
     "NIFTY500 LOWVOL50": {
-      "level": 23010.85,
+      "level": 23010.9,
       "open": 23036.45,
       "high": 23060.85,
       "low": 22936.05,
@@ -1331,7 +1331,7 @@
       "dy": 1.74
     },
     "NIFTY500 MQVLV50": {
-      "level": 30343.1,
+      "level": 30342.2,
       "open": 30330.6,
       "high": 30413.7,
       "low": 30245.8,
@@ -1344,7 +1344,7 @@
       "dy": 2.53
     },
     "NIFTY50 USD": {
-      "level": 9721.0,
+      "level": 9721.14,
       "open": 9710.25,
       "high": 9745.95,
       "low": 9614.75,
@@ -1357,7 +1357,7 @@
       "dy": null
     },
     "NIFTY500 FLEXICAP": {
-      "level": 10387.3,
+      "level": 10386.15,
       "open": 10387.05,
       "high": 10440.45,
       "low": 10362.6,
@@ -1370,7 +1370,7 @@
       "dy": 1.49
     },
     "NIFTY TMMQ 50": {
-      "level": 45334.45,
+      "level": 45332.85,
       "open": 44999.15,
       "high": 45317.75,
       "low": 44994.6,
@@ -1383,7 +1383,7 @@
       "dy": 1.04
     },
     "NIFTY COMMODITIES": {
-      "level": 9329.8,
+      "level": 9328.8,
       "open": 9383.5,
       "high": 9392.95,
       "low": 9298.45,
@@ -1422,7 +1422,7 @@
       "dy": 3.38
     },
     "NIFTY ENERGY": {
-      "level": 36955.85,
+      "level": 36945.0,
       "open": 37093.05,
       "high": 37263.2,
       "low": 36851.6,
@@ -1474,7 +1474,7 @@
       "dy": 0.77
     },
     "NIFTY MNC": {
-      "level": 31265.4,
+      "level": 31256.0,
       "open": 31441.75,
       "high": 31466.95,
       "low": 31204.25,
@@ -1526,7 +1526,7 @@
       "dy": 1.22
     },
     "NIFTY IND DIGITAL": {
-      "level": 9284.3,
+      "level": 9284.8,
       "open": 9130.4,
       "high": 9302.95,
       "low": 9122.6,
@@ -1539,7 +1539,7 @@
       "dy": 1.68
     },
     "NIFTY100 ESG": {
-      "level": 5277.55,
+      "level": 5277.5,
       "open": 5259.1,
       "high": 5286.45,
       "low": 5256.3,
@@ -1552,7 +1552,7 @@
       "dy": 1.38
     },
     "NIFTY INDIA MFG": {
-      "level": 16241.25,
+      "level": 16240.6,
       "open": 16269.85,
       "high": 16306.95,
       "low": 16180.1,
@@ -1565,7 +1565,7 @@
       "dy": 0.89
     },
     "NIFTY TATA 25 CAP": {
-      "level": 14709.6,
+      "level": 14709.2,
       "open": 14733.7,
       "high": 14837.55,
       "low": 14709.6,
@@ -1578,7 +1578,7 @@
       "dy": 1.68
     },
     "NIFTY MULTI MFG": {
-      "level": 17145.45,
+      "level": 17145.8,
       "open": 17200.85,
       "high": 17241.0,
       "low": 17069.75,
@@ -1591,7 +1591,7 @@
       "dy": 0.79
     },
     "NIFTY MULTI INFRA": {
-      "level": 14578.95,
+      "level": 14576.05,
       "open": 14592.1,
       "high": 14655.95,
       "low": 14503.1,
@@ -1604,7 +1604,7 @@
       "dy": 1.04
     },
     "NIFTY IND DEFENCE": {
-      "level": 9741.8,
+      "level": 9739.1,
       "open": 9777.85,
       "high": 9926.25,
       "low": 9733.85,
@@ -1617,7 +1617,7 @@
       "dy": 0.47
     },
     "NIFTY IND TOURISM": {
-      "level": 8505.85,
+      "level": 8503.95,
       "open": 8469.7,
       "high": 8581.3,
       "low": 8456.9,
@@ -1630,7 +1630,7 @@
       "dy": 0.25
     },
     "NIFTY CAPITAL MKT": {
-      "level": 6135.15,
+      "level": 6136.65,
       "open": 6056.15,
       "high": 6203.2,
       "low": 6032.35,
@@ -1643,7 +1643,7 @@
       "dy": 0.87
     },
     "NIFTY EV": {
-      "level": 3283.9,
+      "level": 3283.55,
       "open": 3264.05,
       "high": 3282.75,
       "low": 3259.35,
@@ -1656,7 +1656,7 @@
       "dy": 0.77
     },
     "NIFTY NEW CONSUMP": {
-      "level": 12347.7,
+      "level": 12348.6,
       "open": 12303.5,
       "high": 12394.35,
       "low": 12297.5,
@@ -1669,7 +1669,7 @@
       "dy": 0.63
     },
     "NIFTY CORP MAATR": {
-      "level": 38656.15,
+      "level": 38654.5,
       "open": 38730.2,
       "high": 38822.55,
       "low": 38482.9,
@@ -1682,7 +1682,7 @@
       "dy": 0.96
     },
     "NIFTY MOBILITY": {
-      "level": 23865.6,
+      "level": 23865.55,
       "open": 23736.3,
       "high": 23881.2,
       "low": 23725.5,
@@ -1695,7 +1695,7 @@
       "dy": 0.91
     },
     "NIFTY100 ENH ESG": {
-      "level": 5313.2,
+      "level": 5313.15,
       "open": 5294.6,
       "high": 5322.25,
       "low": 5291.75,
@@ -1708,7 +1708,7 @@
       "dy": 1.39
     },
     "NIFTY COREHOUSING": {
-      "level": 15348.05,
+      "level": 15347.0,
       "open": 15506.0,
       "high": 15509.25,
       "low": 15264.9,
@@ -1721,7 +1721,7 @@
       "dy": 0.75
     },
     "NIFTY HOUSING": {
-      "level": 12085.25,
+      "level": 12085.35,
       "open": 12170.4,
       "high": 12187.25,
       "low": 12052.0,
@@ -1734,7 +1734,7 @@
       "dy": 1.03
     },
     "NIFTY IPO": {
-      "level": 2509.25,
+      "level": 2511.45,
       "open": 2506.0,
       "high": 2520.1,
       "low": 2504.7,
@@ -1747,7 +1747,7 @@
       "dy": 0.13
     },
     "NIFTY MS IND CONS": {
-      "level": 18792.7,
+      "level": 18794.65,
       "open": 18863.3,
       "high": 18933.15,
       "low": 18750.15,
@@ -1760,7 +1760,7 @@
       "dy": 0.73
     },
     "NIFTY NONCYC CONS": {
-      "level": 15927.35,
+      "level": 15928.6,
       "open": 15879.2,
       "high": 15986.8,
       "low": 15829.0,
@@ -1773,7 +1773,7 @@
       "dy": 1.13
     },
     "NIFTY RURAL": {
-      "level": 15359.6,
+      "level": 15359.1,
       "open": 15405.05,
       "high": 15437.9,
       "low": 15286.8,
@@ -1825,7 +1825,7 @@
       "dy": 2.21
     },
     "NIFTY500 SHARIAH": {
-      "level": 7194.55,
+      "level": 7194.85,
       "open": 7166.3,
       "high": 7196.5,
       "low": 7162.05,
@@ -1838,7 +1838,7 @@
       "dy": 1.46
     },
     "NIFTY SME EMERGE": {
-      "level": 14212.15,
+      "level": 14211.35,
       "open": 14195.25,
       "high": 14242.75,
       "low": 14187.0,
@@ -1851,7 +1851,7 @@
       "dy": 0.06
     },
     "NIFTY INTERNET": {
-      "level": 1506.1,
+      "level": 1506.35,
       "open": 1465.95,
       "high": 1512.8,
       "low": 1464.45,
@@ -1864,7 +1864,7 @@
       "dy": 0.21
     },
     "NIFTY WAVES": {
-      "level": 1811.9,
+      "level": 1812.7,
       "open": 1821.1,
       "high": 1831.6,
       "low": 1809.7,
@@ -1877,7 +1877,7 @@
       "dy": 0.51
     },
     "NIFTY INFRALOG": {
-      "level": 11768.2,
+      "level": 11767.3,
       "open": 11793.15,
       "high": 11853.8,
       "low": 11732.05,
@@ -1903,7 +1903,7 @@
       "dy": 2.01
     },
     "NIFTYCONGLOMERATE": {
-      "level": 15024.0,
+      "level": 15022.9,
       "open": 15056.6,
       "high": 15100.0,
       "low": 14999.55,
@@ -1916,7 +1916,7 @@
       "dy": 1.31
     },
     "NIFTY GS 8 13YR": {
-      "level": 3036.81,
+      "level": 3037.78,
       "open": 3033.06,
       "high": 3038.05,
       "low": 3031.26,
@@ -1929,7 +1929,7 @@
       "dy": null
     },
     "NIFTY GS 10YR": {
-      "level": 2657.31,
+      "level": 2658.42,
       "open": 2653.56,
       "high": 2658.93,
       "low": 2651.1,
@@ -1942,7 +1942,7 @@
       "dy": null
     },
     "NIFTY GS 10YR CLN": {
-      "level": 850.02,
+      "level": 850.38,
       "open": 848.82,
       "high": 850.54,
       "low": 848.02,
@@ -1955,7 +1955,7 @@
       "dy": null
     },
     "NIFTY GS 4 8YR": {
-      "level": 3332.4,
+      "level": 3330.99,
       "open": 3328.6,
       "high": 3333.09,
       "low": 3327.39,
@@ -1968,7 +1968,7 @@
       "dy": null
     },
     "NIFTY GS 11 15YR": {
-      "level": 3368.92,
+      "level": 3371.25,
       "open": 3365.03,
       "high": 3370.4,
       "low": 3363.52,
@@ -1981,7 +1981,7 @@
       "dy": null
     },
     "NIFTY GS 15YRPLUS": {
-      "level": 3562.17,
+      "level": 3563.51,
       "open": 3553.03,
       "high": 3563.97,
       "low": 3553.03,
@@ -1994,7 +1994,7 @@
       "dy": null
     },
     "NIFTY GS COMPSITE": {
-      "level": 3135.81,
+      "level": 3136.72,
       "open": 3131.1,
       "high": 3137.13,
       "low": 3129.56,
@@ -2007,7 +2007,7 @@
       "dy": null
     },
     "BHARATBOND-APR30": {
-      "level": 1611.56,
+      "level": 1610.05,
       "open": 1611.41,
       "high": 1611.56,
       "low": 1611.41,
@@ -2020,7 +2020,7 @@
       "dy": null
     },
     "BHARATBOND-APR31": {
-      "level": 1458.74,
+      "level": 1458.72,
       "open": 1458.71,
       "high": 1458.74,
       "low": 1458.71,
@@ -2033,7 +2033,7 @@
       "dy": null
     },
     "BHARATBOND-APR32": {
-      "level": 1321.43,
+      "level": 1321.19,
       "open": 1321.41,
       "high": 1321.43,
       "low": 1321.41,
@@ -2046,7 +2046,7 @@
       "dy": null
     },
     "BHARATBOND-APR33": {
-      "level": 1280.24,
+      "level": 1280.25,
       "open": 1280.23,
       "high": 1280.24,
       "low": 1280.23,
@@ -2060,8 +2060,8 @@
     }
   },
   "flows": {
-    "date": "09 Dec 2026",
-    "updated": "2026-12-09T17:10:57Z",
+    "date": "10 Dec 2026",
+    "updated": "2026-12-10T00:23:28Z",
     "categories": [
       {
         "category": "DII",
@@ -2085,7 +2085,7 @@
     "summary": {
       "fii_daily_net": 3412.23,
       "dii_daily_net": -654.44,
-      "date": "09 Dec 2026",
+      "date": "10 Dec 2026",
       "note": "NSE provisional daily data"
     }
   },
