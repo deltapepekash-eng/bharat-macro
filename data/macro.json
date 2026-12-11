@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-10T18:44:01Z",
-  "updated_ist": "11 Dec 2026 \u00b7 00:14 IST",
+  "updated": "2026-12-11T02:55:46Z",
+  "updated_ist": "11 Dec 2026 \u00b7 08:25 IST",
   "version": "3.1",
   "indicators": {
     "gdp": {
-      "value": 6.4,
+      "value": 7.57,
       "unit": "%",
-      "period": "FY25",
+      "period": "2025",
       "label": "GDP Growth (YoY)",
       "status": "good",
-      "badge": "NORMAL",
-      "change": "6.4% YoY",
+      "badge": "STRONG",
+      "change": "7.57% YoY",
       "dir": "up",
       "warning": null,
       "history": {
@@ -31,9 +31,9 @@
       }
     },
     "cpi": {
-      "value": 4.6,
+      "value": 2.4,
       "unit": "%",
-      "period": "Latest",
+      "period": "2025",
       "label": "CPI Inflation (Headline)",
       "status": "good",
       "badge": "IN BAND",
@@ -44,7 +44,7 @@
     "repo": {
       "value": 6.0,
       "unit": "%",
-      "period": "10 Dec 2026",
+      "period": "11 Dec 2026",
       "label": "Repo Rate",
       "status": "good",
       "badge": "ACCOMMODATIVE",
@@ -55,7 +55,7 @@
     "gsec": {
       "value": 6.74,
       "unit": "%",
-      "period": "10 Dec 2026",
+      "period": "11 Dec 2026",
       "label": "10Y G-Sec Yield",
       "status": "good",
       "badge": "NORMAL",
@@ -66,18 +66,18 @@
     "inrusd": {
       "value": 84.3,
       "unit": "\u20b9",
-      "period": "10 Dec 2026",
+      "period": "11 Dec 2026",
       "label": "INR / USD",
       "status": "good",
       "badge": "STABLE",
-      "change": "RBI Reference Rate \u00b7 10 Dec 2026",
+      "change": "RBI Reference Rate \u00b7 11 Dec 2026",
       "dir": "fl",
       "warning": null
     },
     "nifty50_lvl": {
       "value": 25719.45,
       "unit": "",
-      "period": "10 Dec 2026",
+      "period": "11 Dec 2026",
       "label": "Nifty 50 Level",
       "status": "good",
       "badge": "LIVE",
@@ -88,7 +88,7 @@
     "nifty_pe": {
       "value": 20.95,
       "unit": "x",
-      "period": "10 Dec 2026",
+      "period": "11 Dec 2026",
       "label": "Nifty 50 P/E",
       "status": "good",
       "badge": "FAIR",
@@ -99,7 +99,7 @@
     "nifty_pb": {
       "value": 3.16,
       "unit": "x",
-      "period": "10 Dec 2026",
+      "period": "11 Dec 2026",
       "label": "Nifty 50 P/B",
       "status": "good",
       "badge": "FAIR",
@@ -110,7 +110,7 @@
     "india_vix": {
       "value": 14.52,
       "unit": "",
-      "period": "10 Dec 2026",
+      "period": "11 Dec 2026",
       "label": "India VIX",
       "status": "good",
       "badge": "LOW FEAR",
@@ -121,7 +121,7 @@
     "brent": {
       "value": 74.0,
       "unit": "$/bbl",
-      "period": "10 Dec 2026",
+      "period": "11 Dec 2026",
       "label": "Brent Crude Oil",
       "status": "good",
       "badge": "INDIA POSITIVE",
@@ -132,7 +132,7 @@
     "crude_wti": {
       "value": 69.5,
       "unit": "$/bbl",
-      "period": "10 Dec 2026",
+      "period": "11 Dec 2026",
       "label": "WTI Crude Oil",
       "status": "good",
       "badge": "BENIGN",
@@ -143,7 +143,7 @@
     "gold": {
       "value": 3340.0,
       "unit": "$/oz",
-      "period": "10 Dec 2026",
+      "period": "11 Dec 2026",
       "label": "Gold",
       "status": "warn",
       "badge": "RECORD HIGH",
@@ -154,7 +154,7 @@
     "silver": {
       "value": 32.8,
       "unit": "$/oz",
-      "period": "10 Dec 2026",
+      "period": "11 Dec 2026",
       "label": "Silver",
       "status": "good",
       "badge": "INDUSTRIAL",
@@ -165,7 +165,7 @@
     "copper": {
       "value": 4.62,
       "unit": "$/lb",
-      "period": "10 Dec 2026",
+      "period": "11 Dec 2026",
       "label": "Copper (Dr. Copper)",
       "status": "good",
       "badge": "GROWTH OK",
@@ -176,7 +176,7 @@
     "dxy": {
       "value": 99.1,
       "unit": "",
-      "period": "10 Dec 2026",
+      "period": "11 Dec 2026",
       "label": "US Dollar Index (DXY)",
       "status": "good",
       "badge": "EM POSITIVE",
@@ -187,7 +187,7 @@
     "fed_rate": {
       "value": 3.88,
       "unit": "%",
-      "period": "10 Dec 2026",
+      "period": "11 Dec 2026",
       "label": "Fed Funds Rate",
       "status": "good",
       "badge": "NEUTRAL",
@@ -196,20 +196,20 @@
       "warning": null
     },
     "us10y": {
-      "value": 5.01,
+      "value": 4.92,
       "unit": "%",
-      "period": "10 Dec 2026",
+      "period": "11 Dec 2026",
       "label": "US 10Y Treasury Yield",
       "status": "warn",
       "badge": "WATCH",
-      "change": "5.01%",
+      "change": "4.92%",
       "dir": "fl",
-      "warning": "US 10Y 5.01% \u2014 FII outflow pressure on India"
+      "warning": "US 10Y 4.92% \u2014 FII outflow pressure on India"
     },
     "us_vix": {
       "value": 20.7,
       "unit": "",
-      "period": "10 Dec 2026",
+      "period": "11 Dec 2026",
       "label": "VIX (US Fear Index)",
       "status": "warn",
       "badge": "ELEVATED",
@@ -220,7 +220,7 @@
     "us_nfp": {
       "value": -6.0,
       "unit": "K",
-      "period": "10 Dec 2026",
+      "period": "11 Dec 2026",
       "label": "US Non-Farm Payrolls (Monthly)",
       "status": "danger",
       "badge": "WEAK",
@@ -231,7 +231,7 @@
     "us_unemp": {
       "value": 4.0,
       "unit": "%",
-      "period": "10 Dec 2026",
+      "period": "11 Dec 2026",
       "label": "US Unemployment Rate",
       "status": "good",
       "badge": "FULL EMPLOYMENT",
@@ -2050,8 +2050,8 @@
     }
   },
   "flows": {
-    "date": "10 Dec 2026",
-    "updated": "2026-12-10T18:44:07Z",
+    "date": "11 Dec 2026",
+    "updated": "2026-12-11T02:55:52Z",
     "categories": [
       {
         "category": "DII",
@@ -2075,7 +2075,7 @@
     "summary": {
       "fii_daily_net": 4985.56,
       "dii_daily_net": 3944.39,
-      "date": "10 Dec 2026",
+      "date": "11 Dec 2026",
       "note": "NSE provisional daily data"
     }
   },
@@ -2085,9 +2085,34 @@
       "value": 7.57,
       "year": "2025"
     },
+    "CHN": {
+      "name": "China",
+      "value": 4.96,
+      "year": "2025"
+    },
+    "USA": {
+      "name": "USA",
+      "value": 2.16,
+      "year": "2025"
+    },
     "EMU": {
       "name": "Eurozone",
       "value": 1.41,
+      "year": "2025"
+    },
+    "JPN": {
+      "name": "Japan",
+      "value": 1.19,
+      "year": "2025"
+    },
+    "GBR": {
+      "name": "UK",
+      "value": 1.39,
+      "year": "2025"
+    },
+    "WLD": {
+      "name": "World",
+      "value": 2.92,
       "year": "2025"
     }
   },
