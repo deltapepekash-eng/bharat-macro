@@ -1,24 +1,20 @@
 {
-  "updated": "2026-12-24T16:53:13Z",
-  "updated_ist": "24 Dec 2026 \u00b7 22:23 IST",
+  "updated": "2026-12-25T10:57:31Z",
+  "updated_ist": "25 Dec 2026 \u00b7 16:27 IST",
   "version": "3.1",
   "indicators": {
     "gdp": {
-      "value": 7.82,
+      "value": 6.4,
       "unit": "%",
-      "period": "2025",
+      "period": "FY25",
       "label": "GDP Growth (YoY)",
       "status": "good",
-      "badge": "STRONG",
-      "change": "7.82% YoY",
+      "badge": "NORMAL",
+      "change": "6.4% YoY",
       "dir": "up",
       "warning": null,
       "history": {
         "labels": [
-          "2016",
-          "2017",
-          "2018",
-          "2019",
           "2020",
           "2021",
           "2022",
@@ -27,10 +23,6 @@
           "2025"
         ],
         "values": [
-          8.26,
-          6.8,
-          6.45,
-          3.87,
           -5.78,
           9.69,
           7.85,
@@ -54,7 +46,7 @@
     "repo": {
       "value": 6.0,
       "unit": "%",
-      "period": "24 Dec 2026",
+      "period": "25 Dec 2026",
       "label": "Repo Rate",
       "status": "good",
       "badge": "ACCOMMODATIVE",
@@ -65,7 +57,7 @@
     "gsec": {
       "value": 6.74,
       "unit": "%",
-      "period": "24 Dec 2026",
+      "period": "25 Dec 2026",
       "label": "10Y G-Sec Yield",
       "status": "good",
       "badge": "NORMAL",
@@ -76,18 +68,18 @@
     "inrusd": {
       "value": 84.3,
       "unit": "\u20b9",
-      "period": "24 Dec 2026",
+      "period": "25 Dec 2026",
       "label": "INR / USD",
       "status": "good",
       "badge": "STABLE",
-      "change": "RBI Reference Rate \u00b7 24 Dec 2026",
+      "change": "RBI Reference Rate \u00b7 25 Dec 2026",
       "dir": "fl",
       "warning": null
     },
     "nifty50_lvl": {
       "value": 25280.4,
       "unit": "",
-      "period": "24 Dec 2026",
+      "period": "25 Dec 2026",
       "label": "Nifty 50 Level",
       "status": "good",
       "badge": "LIVE",
@@ -98,7 +90,7 @@
     "nifty_pe": {
       "value": 20.59,
       "unit": "x",
-      "period": "24 Dec 2026",
+      "period": "25 Dec 2026",
       "label": "Nifty 50 P/E",
       "status": "good",
       "badge": "FAIR",
@@ -109,7 +101,7 @@
     "nifty_pb": {
       "value": 3.1,
       "unit": "x",
-      "period": "24 Dec 2026",
+      "period": "25 Dec 2026",
       "label": "Nifty 50 P/B",
       "status": "good",
       "badge": "FAIR",
@@ -120,7 +112,7 @@
     "india_vix": {
       "value": 12.66,
       "unit": "",
-      "period": "24 Dec 2026",
+      "period": "25 Dec 2026",
       "label": "India VIX",
       "status": "good",
       "badge": "LOW FEAR",
@@ -131,7 +123,7 @@
     "brent": {
       "value": 74.0,
       "unit": "$/bbl",
-      "period": "24 Dec 2026",
+      "period": "25 Dec 2026",
       "label": "Brent Crude Oil",
       "status": "good",
       "badge": "INDIA POSITIVE",
@@ -142,7 +134,7 @@
     "crude_wti": {
       "value": 69.5,
       "unit": "$/bbl",
-      "period": "24 Dec 2026",
+      "period": "25 Dec 2026",
       "label": "WTI Crude Oil",
       "status": "good",
       "badge": "BENIGN",
@@ -153,7 +145,7 @@
     "gold": {
       "value": 3340.0,
       "unit": "$/oz",
-      "period": "24 Dec 2026",
+      "period": "25 Dec 2026",
       "label": "Gold",
       "status": "warn",
       "badge": "RECORD HIGH",
@@ -164,7 +156,7 @@
     "silver": {
       "value": 32.8,
       "unit": "$/oz",
-      "period": "24 Dec 2026",
+      "period": "25 Dec 2026",
       "label": "Silver",
       "status": "good",
       "badge": "INDUSTRIAL",
@@ -175,7 +167,7 @@
     "copper": {
       "value": 4.62,
       "unit": "$/lb",
-      "period": "24 Dec 2026",
+      "period": "25 Dec 2026",
       "label": "Copper (Dr. Copper)",
       "status": "good",
       "badge": "GROWTH OK",
@@ -186,7 +178,7 @@
     "dxy": {
       "value": 99.1,
       "unit": "",
-      "period": "24 Dec 2026",
+      "period": "25 Dec 2026",
       "label": "US Dollar Index (DXY)",
       "status": "good",
       "badge": "EM POSITIVE",
@@ -197,7 +189,7 @@
     "fed_rate": {
       "value": 3.88,
       "unit": "%",
-      "period": "24 Dec 2026",
+      "period": "25 Dec 2026",
       "label": "Fed Funds Rate",
       "status": "good",
       "badge": "NEUTRAL",
@@ -208,7 +200,7 @@
     "us10y": {
       "value": 5.02,
       "unit": "%",
-      "period": "24 Dec 2026",
+      "period": "25 Dec 2026",
       "label": "US 10Y Treasury Yield",
       "status": "warn",
       "badge": "WATCH",
@@ -219,7 +211,7 @@
     "us_vix": {
       "value": 15.7,
       "unit": "",
-      "period": "24 Dec 2026",
+      "period": "25 Dec 2026",
       "label": "VIX (US Fear Index)",
       "status": "good",
       "badge": "CALM",
@@ -230,7 +222,7 @@
     "us_nfp": {
       "value": -6.0,
       "unit": "K",
-      "period": "24 Dec 2026",
+      "period": "25 Dec 2026",
       "label": "US Non-Farm Payrolls (Monthly)",
       "status": "danger",
       "badge": "WEAK",
@@ -241,7 +233,7 @@
     "us_unemp": {
       "value": 4.0,
       "unit": "%",
-      "period": "24 Dec 2026",
+      "period": "25 Dec 2026",
       "label": "US Unemployment Rate",
       "status": "good",
       "badge": "FULL EMPLOYMENT",
@@ -2060,8 +2052,8 @@
     }
   },
   "flows": {
-    "date": "24 Dec 2026",
-    "updated": "2026-12-24T16:53:19Z",
+    "date": "25 Dec 2026",
+    "updated": "2026-12-25T10:57:37Z",
     "categories": [
       {
         "category": "DII",
@@ -2085,7 +2077,7 @@
     "summary": {
       "fii_daily_net": -1855.15,
       "dii_daily_net": 2211.2,
-      "date": "24 Dec 2026",
+      "date": "25 Dec 2026",
       "note": "NSE provisional daily data"
     }
   },
