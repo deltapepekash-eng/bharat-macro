@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-25T10:57:31Z",
-  "updated_ist": "25 Dec 2026 \u00b7 16:27 IST",
+  "updated": "2026-12-25T16:54:13Z",
+  "updated_ist": "25 Dec 2026 \u00b7 22:24 IST",
   "version": "3.1",
   "indicators": {
     "gdp": {
-      "value": 6.4,
+      "value": 7.82,
       "unit": "%",
-      "period": "FY25",
+      "period": "2025",
       "label": "GDP Growth (YoY)",
       "status": "good",
-      "badge": "NORMAL",
-      "change": "6.4% YoY",
+      "badge": "STRONG",
+      "change": "7.82% YoY",
       "dir": "up",
       "warning": null,
       "history": {
@@ -2053,7 +2053,7 @@
   },
   "flows": {
     "date": "25 Dec 2026",
-    "updated": "2026-12-25T10:57:37Z",
+    "updated": "2026-12-25T16:54:18Z",
     "categories": [
       {
         "category": "DII",
