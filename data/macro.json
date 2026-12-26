@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T10:29:03Z",
-  "updated_ist": "26 Dec 2026 \u00b7 15:59 IST",
+  "updated": "2026-12-26T15:56:34Z",
+  "updated_ist": "26 Dec 2026 \u00b7 21:26 IST",
   "version": "3.1",
   "indicators": {
     "gdp": {
@@ -15,6 +15,10 @@
       "warning": null,
       "history": {
         "labels": [
+          "2016",
+          "2017",
+          "2018",
+          "2019",
           "2020",
           "2021",
           "2022",
@@ -23,6 +27,10 @@
           "2025"
         ],
         "values": [
+          8.26,
+          6.8,
+          6.45,
+          3.87,
           -5.78,
           9.69,
           7.85,
@@ -2053,7 +2061,7 @@
   },
   "flows": {
     "date": "26 Dec 2026",
-    "updated": "2026-12-26T10:29:09Z",
+    "updated": "2026-12-26T15:56:40Z",
     "categories": [
       {
         "category": "DII",
@@ -2105,11 +2113,6 @@
     "JPN": {
       "name": "Japan",
       "value": 1.19,
-      "year": "2025"
-    },
-    "GBR": {
-      "name": "UK",
-      "value": 1.31,
       "year": "2025"
     },
     "WLD": {
