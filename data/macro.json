@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T17:47:24Z",
-  "updated_ist": "01 Jan 2027 \u00b7 23:17 IST",
+  "updated": "2027-01-02T10:42:25Z",
+  "updated_ist": "02 Jan 2027 \u00b7 16:12 IST",
   "version": "3.1",
   "indicators": {
     "gdp": {
@@ -54,7 +54,7 @@
     "repo": {
       "value": 6.0,
       "unit": "%",
-      "period": "01 Jan 2027",
+      "period": "02 Jan 2027",
       "label": "Repo Rate",
       "status": "good",
       "badge": "ACCOMMODATIVE",
@@ -65,7 +65,7 @@
     "gsec": {
       "value": 6.74,
       "unit": "%",
-      "period": "01 Jan 2027",
+      "period": "02 Jan 2027",
       "label": "10Y G-Sec Yield",
       "status": "good",
       "badge": "NORMAL",
@@ -76,18 +76,18 @@
     "inrusd": {
       "value": 84.3,
       "unit": "\u20b9",
-      "period": "01 Jan 2027",
+      "period": "02 Jan 2027",
       "label": "INR / USD",
       "status": "good",
       "badge": "STABLE",
-      "change": "RBI Reference Rate \u00b7 01 Jan 2027",
+      "change": "RBI Reference Rate \u00b7 02 Jan 2027",
       "dir": "fl",
       "warning": null
     },
     "nifty50_lvl": {
       "value": 25275.5,
       "unit": "",
-      "period": "01 Jan 2027",
+      "period": "02 Jan 2027",
       "label": "Nifty 50 Level",
       "status": "good",
       "badge": "LIVE",
@@ -98,7 +98,7 @@
     "nifty_pe": {
       "value": 20.63,
       "unit": "x",
-      "period": "01 Jan 2027",
+      "period": "02 Jan 2027",
       "label": "Nifty 50 P/E",
       "status": "good",
       "badge": "FAIR",
@@ -109,7 +109,7 @@
     "nifty_pb": {
       "value": 3.11,
       "unit": "x",
-      "period": "01 Jan 2027",
+      "period": "02 Jan 2027",
       "label": "Nifty 50 P/B",
       "status": "good",
       "badge": "FAIR",
@@ -120,7 +120,7 @@
     "india_vix": {
       "value": 13.28,
       "unit": "",
-      "period": "01 Jan 2027",
+      "period": "02 Jan 2027",
       "label": "India VIX",
       "status": "good",
       "badge": "LOW FEAR",
@@ -131,7 +131,7 @@
     "brent": {
       "value": 74.0,
       "unit": "$/bbl",
-      "period": "01 Jan 2027",
+      "period": "02 Jan 2027",
       "label": "Brent Crude Oil",
       "status": "good",
       "badge": "INDIA POSITIVE",
@@ -142,7 +142,7 @@
     "crude_wti": {
       "value": 69.5,
       "unit": "$/bbl",
-      "period": "01 Jan 2027",
+      "period": "02 Jan 2027",
       "label": "WTI Crude Oil",
       "status": "good",
       "badge": "BENIGN",
@@ -153,7 +153,7 @@
     "gold": {
       "value": 3340.0,
       "unit": "$/oz",
-      "period": "01 Jan 2027",
+      "period": "02 Jan 2027",
       "label": "Gold",
       "status": "warn",
       "badge": "RECORD HIGH",
@@ -164,7 +164,7 @@
     "silver": {
       "value": 32.8,
       "unit": "$/oz",
-      "period": "01 Jan 2027",
+      "period": "02 Jan 2027",
       "label": "Silver",
       "status": "good",
       "badge": "INDUSTRIAL",
@@ -175,7 +175,7 @@
     "copper": {
       "value": 4.62,
       "unit": "$/lb",
-      "period": "01 Jan 2027",
+      "period": "02 Jan 2027",
       "label": "Copper (Dr. Copper)",
       "status": "good",
       "badge": "GROWTH OK",
@@ -186,7 +186,7 @@
     "dxy": {
       "value": 99.1,
       "unit": "",
-      "period": "01 Jan 2027",
+      "period": "02 Jan 2027",
       "label": "US Dollar Index (DXY)",
       "status": "good",
       "badge": "EM POSITIVE",
@@ -197,7 +197,7 @@
     "fed_rate": {
       "value": 3.88,
       "unit": "%",
-      "period": "01 Jan 2027",
+      "period": "02 Jan 2027",
       "label": "Fed Funds Rate",
       "status": "good",
       "badge": "NEUTRAL",
@@ -208,7 +208,7 @@
     "us10y": {
       "value": 5.06,
       "unit": "%",
-      "period": "01 Jan 2027",
+      "period": "02 Jan 2027",
       "label": "US 10Y Treasury Yield",
       "status": "warn",
       "badge": "WATCH",
@@ -219,7 +219,7 @@
     "us_vix": {
       "value": 16.8,
       "unit": "",
-      "period": "01 Jan 2027",
+      "period": "02 Jan 2027",
       "label": "VIX (US Fear Index)",
       "status": "good",
       "badge": "CALM",
@@ -230,7 +230,7 @@
     "us_nfp": {
       "value": -6.0,
       "unit": "K",
-      "period": "01 Jan 2027",
+      "period": "02 Jan 2027",
       "label": "US Non-Farm Payrolls (Monthly)",
       "status": "danger",
       "badge": "WEAK",
@@ -241,7 +241,7 @@
     "us_unemp": {
       "value": 4.0,
       "unit": "%",
-      "period": "01 Jan 2027",
+      "period": "02 Jan 2027",
       "label": "US Unemployment Rate",
       "status": "good",
       "badge": "FULL EMPLOYMENT",
@@ -2060,8 +2060,8 @@
     }
   },
   "flows": {
-    "date": "01 Jan 2027",
-    "updated": "2027-01-01T17:47:30Z",
+    "date": "02 Jan 2027",
+    "updated": "2027-01-02T10:42:32Z",
     "categories": [
       {
         "category": "DII",
@@ -2085,7 +2085,7 @@
     "summary": {
       "fii_daily_net": -683.65,
       "dii_daily_net": -1215.61,
-      "date": "01 Jan 2027",
+      "date": "02 Jan 2027",
       "note": "NSE provisional daily data"
     }
   },
